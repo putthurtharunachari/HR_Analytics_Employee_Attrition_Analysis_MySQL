@@ -1,0 +1,484 @@
+EmployeeNumber,Department,MonthlyIncome,DEPARTMENT_AVG_INCOME
+1338,"Human Resources",19717,6654.5079
+1625,"Human Resources",19658,6654.5079
+1973,"Human Resources",19636,6654.5079
+734,"Human Resources",19189,6654.5079
+731,"Human Resources",19141,6654.5079
+140,"Human Resources",18844,6654.5079
+644,"Human Resources",18200,6654.5079
+148,"Human Resources",17328,6654.5079
+1408,"Human Resources",16799,6654.5079
+1550,"Human Resources",16437,6654.5079
+1352,"Human Resources",14026,6654.5079
+698,"Human Resources",10725,6654.5079
+1098,"Human Resources",10482,6654.5079
+590,"Human Resources",9950,6654.5079
+1744,"Human Resources",9756,6654.5079
+2040,"Human Resources",8837,6654.5079
+1419,"Human Resources",7988,6654.5079
+259,"Research & Development",19999,6281.2529
+1035,"Research & Development",19973,6281.2529
+1191,"Research & Development",19943,6281.2529
+226,"Research & Development",19926,6281.2529
+787,"Research & Development",19859,6281.2529
+1255,"Research & Development",19740,6281.2529
+1423,"Research & Development",19701,6281.2529
+1867,"Research & Development",19665,6281.2529
+1069,"Research & Development",19627,6281.2529
+1128,"Research & Development",19626,6281.2529
+1595,"Research & Development",19613,6281.2529
+549,"Research & Development",19566,6281.2529
+58,"Research & Development",19545,6281.2529
+162,"Research & Development",19537,6281.2529
+671,"Research & Development",19513,6281.2529
+638,"Research & Development",19502,6281.2529
+352,"Research & Development",19436,6281.2529
+2022,"Research & Development",19431,6281.2529
+999,"Research & Development",19419,6281.2529
+522,"Research & Development",19406,6281.2529
+1866,"Research & Development",19392,6281.2529
+1789,"Research & Development",19328,6281.2529
+444,"Research & Development",19272,6281.2529
+825,"Research & Development",19246,6281.2529
+1061,"Research & Development",19237,6281.2529
+319,"Research & Development",19232,6281.2529
+336,"Research & Development",19202,6281.2529
+531,"Research & Development",19197,6281.2529
+1288,"Research & Development",19190,6281.2529
+1336,"Research & Development",19187,6281.2529
+1941,"Research & Development",19161,6281.2529
+385,"Research & Development",19144,6281.2529
+32,"Research & Development",19094,6281.2529
+1217,"Research & Development",19081,6281.2529
+1608,"Research & Development",19049,6281.2529
+374,"Research & Development",19045,6281.2529
+1770,"Research & Development",19038,6281.2529
+253,"Research & Development",19033,6281.2529
+2031,"Research & Development",18880,6281.2529
+80,"Research & Development",18740,6281.2529
+254,"Research & Development",18722,6281.2529
+1256,"Research & Development",18711,6281.2529
+396,"Research & Development",18665,6281.2529
+1201,"Research & Development",18606,6281.2529
+809,"Research & Development",18430,6281.2529
+447,"Research & Development",18300,6281.2529
+1263,"Research & Development",18265,6281.2529
+141,"Research & Development",18172,6281.2529
+1306,"Research & Development",18061,6281.2529
+905,"Research & Development",17924,6281.2529
+1334,"Research & Development",17861,6281.2529
+575,"Research & Development",17861,6281.2529
+1215,"Research & Development",17856,6281.2529
+1250,"Research & Development",17779,6281.2529
+1109,"Research & Development",17665,6281.2529
+815,"Research & Development",17639,6281.2529
+1666,"Research & Development",17603,6281.2529
+386,"Research & Development",17584,6281.2529
+1665,"Research & Development",17426,6281.2529
+997,"Research & Development",17399,6281.2529
+1422,"Research & Development",17328,6281.2529
+199,"Research & Development",17181,6281.2529
+1900,"Research & Development",17174,6281.2529
+1443,"Research & Development",17169,6281.2529
+843,"Research & Development",17159,6281.2529
+1307,"Research & Development",17123,6281.2529
+976,"Research & Development",17099,6281.2529
+429,"Research & Development",17068,6281.2529
+569,"Research & Development",17046,6281.2529
+1485,"Research & Development",17007,6281.2529
+1116,"Research & Development",16885,6281.2529
+1317,"Research & Development",16880,6281.2529
+1892,"Research & Development",16823,6281.2529
+264,"Research & Development",16792,6281.2529
+1074,"Research & Development",16756,6281.2529
+820,"Research & Development",16752,6281.2529
+1719,"Research & Development",16704,6281.2529
+505,"Research & Development",16659,6281.2529
+661,"Research & Development",16627,6281.2529
+1472,"Research & Development",16598,6281.2529
+546,"Research & Development",16555,6281.2529
+1430,"Research & Development",16422,6281.2529
+1655,"Research & Development",16413,6281.2529
+1523,"Research & Development",16328,6281.2529
+612,"Research & Development",16184,6281.2529
+1264,"Research & Development",16124,6281.2529
+1520,"Research & Development",16032,6281.2529
+468,"Research & Development",15992,6281.2529
+1837,"Research & Development",15787,6281.2529
+664,"Research & Development",15402,6281.2529
+1677,"Research & Development",15379,6281.2529
+1644,"Research & Development",15202,6281.2529
+730,"Research & Development",14814,6281.2529
+84,"Research & Development",14756,6281.2529
+1424,"Research & Development",14732,6281.2529
+1539,"Research & Development",14411,6281.2529
+520,"Research & Development",14336,6281.2529
+901,"Research & Development",14275,6281.2529
+1005,"Research & Development",13973,6281.2529
+1661,"Research & Development",13966,6281.2529
+431,"Research & Development",13964,6281.2529
+867,"Research & Development",13826,6281.2529
+1468,"Research & Development",13757,6281.2529
+2017,"Research & Development",13744,6281.2529
+258,"Research & Development",13734,6281.2529
+1032,"Research & Development",13726,6281.2529
+337,"Research & Development",13675,6281.2529
+102,"Research & Development",13664,6281.2529
+582,"Research & Development",13610,6281.2529
+380,"Research & Development",13603,6281.2529
+950,"Research & Development",13582,6281.2529
+1278,"Research & Development",13577,6281.2529
+2034,"Research & Development",13570,6281.2529
+126,"Research & Development",13549,6281.2529
+119,"Research & Development",13503,6281.2529
+1166,"Research & Development",13499,6281.2529
+372,"Research & Development",13496,6281.2529
+1800,"Research & Development",13464,6281.2529
+73,"Research & Development",13458,6281.2529
+1373,"Research & Development",13402,6281.2529
+1911,"Research & Development",13348,6281.2529
+1656,"Research & Development",13269,6281.2529
+1401,"Research & Development",13247,6281.2529
+101,"Research & Development",13245,6281.2529
+601,"Research & Development",13237,6281.2529
+2015,"Research & Development",13206,6281.2529
+1242,"Research & Development",13191,6281.2529
+1367,"Research & Development",13142,6281.2529
+1786,"Research & Development",13116,6281.2529
+1775,"Research & Development",12965,6281.2529
+844,"Research & Development",12808,6281.2529
+1026,"Research & Development",12742,6281.2529
+296,"Research & Development",12490,6281.2529
+306,"Research & Development",12185,6281.2529
+1127,"Research & Development",12169,6281.2529
+421,"Research & Development",12061,6281.2529
+381,"Research & Development",11996,6281.2529
+28,"Research & Development",11994,6281.2529
+2000,"Research & Development",11957,6281.2529
+564,"Research & Development",11935,6281.2529
+1321,"Research & Development",11916,6281.2529
+428,"Research & Development",11878,6281.2529
+376,"Research & Development",11849,6281.2529
+742,"Research & Development",11713,6281.2529
+817,"Research & Development",11691,6281.2529
+153,"Research & Development",11631,6281.2529
+461,"Research & Development",11510,6281.2529
+1015,"Research & Development",11416,6281.2529
+1606,"Research & Development",11245,6281.2529
+1516,"Research & Development",11244,6281.2529
+727,"Research & Development",11159,6281.2529
+762,"Research & Development",11103,6281.2529
+1979,"Research & Development",11031,6281.2529
+1024,"Research & Development",10999,6281.2529
+1096,"Research & Development",10976,6281.2529
+499,"Research & Development",10965,6281.2529
+343,"Research & Development",10938,6281.2529
+1397,"Research & Development",10920,6281.2529
+899,"Research & Development",10903,6281.2529
+1697,"Research & Development",10883,6281.2529
+1043,"Research & Development",10880,6281.2529
+1460,"Research & Development",10851,6281.2529
+1007,"Research & Development",10845,6281.2529
+1126,"Research & Development",10820,6281.2529
+1712,"Research & Development",10748,6281.2529
+1013,"Research & Development",10739,6281.2529
+880,"Research & Development",10685,6281.2529
+124,"Research & Development",10673,6281.2529
+179,"Research & Development",10650,6281.2529
+581,"Research & Development",10648,6281.2529
+940,"Research & Development",10552,6281.2529
+624,"Research & Development",10527,6281.2529
+1283,"Research & Development",10512,6281.2529
+1245,"Research & Development",10502,6281.2529
+491,"Research & Development",10496,6281.2529
+1484,"Research & Development",10466,6281.2529
+1118,"Research & Development",10445,6281.2529
+1628,"Research & Development",10435,6281.2529
+1014,"Research & Development",10388,6281.2529
+1827,"Research & Development",10333,6281.2529
+1092,"Research & Development",10322,6281.2529
+165,"Research & Development",10312,6281.2529
+1182,"Research & Development",10274,6281.2529
+1237,"Research & Development",10252,6281.2529
+36,"Research & Development",10248,6281.2529
+845,"Research & Development",10221,6281.2529
+1496,"Research & Development",10209,6281.2529
+1572,"Research & Development",10169,6281.2529
+1547,"Research & Development",10124,6281.2529
+83,"Research & Development",10096,6281.2529
+342,"Research & Development",10048,6281.2529
+1360,"Research & Development",10008,6281.2529
+2062,"Research & Development",9991,6281.2529
+451,"Research & Development",9985,6281.2529
+20,"Research & Development",9980,6281.2529
+1084,"Research & Development",9957,6281.2529
+2057,"Research & Development",9936,6281.2529
+70,"Research & Development",9884,6281.2529
+634,"Research & Development",9824,6281.2529
+587,"Research & Development",9824,6281.2529
+86,"Research & Development",9724,6281.2529
+1544,"Research & Development",9715,6281.2529
+1966,"Research & Development",9679,6281.2529
+1816,"Research & Development",9667,6281.2529
+417,"Research & Development",9613,6281.2529
+256,"Research & Development",9547,6281.2529
+12,"Research & Development",9526,6281.2529
+223,"Research & Development",9439,6281.2529
+689,"Research & Development",9434,6281.2529
+288,"Research & Development",9396,6281.2529
+1465,"Research & Development",9380,6281.2529
+1412,"Research & Development",9362,6281.2529
+442,"Research & Development",8943,6281.2529
+1821,"Research & Development",8926,6281.2529
+1073,"Research & Development",8858,6281.2529
+1590,"Research & Development",8853,6281.2529
+699,"Research & Development",8847,6281.2529
+1088,"Research & Development",8823,6281.2529
+733,"Research & Development",8793,6281.2529
+1082,"Research & Development",8722,6281.2529
+1993,"Research & Development",8633,6281.2529
+717,"Research & Development",8621,6281.2529
+1529,"Research & Development",8606,6281.2529
+1857,"Research & Development",8578,6281.2529
+1344,"Research & Development",8500,6281.2529
+292,"Research & Development",8474,6281.2529
+1525,"Research & Development",8376,6281.2529
+1790,"Research & Development",8321,6281.2529
+464,"Research & Development",8095,6281.2529
+1651,"Research & Development",8008,6281.2529
+1295,"Research & Development",7978,6281.2529
+543,"Research & Development",7969,6281.2529
+1641,"Research & Development",7945,6281.2529
+1363,"Research & Development",7898,6281.2529
+1703,"Research & Development",7879,6281.2529
+743,"Research & Development",7861,6281.2529
+1133,"Research & Development",7779,6281.2529
+1638,"Research & Development",7756,6281.2529
+1103,"Research & Development",7756,6281.2529
+692,"Research & Development",7725,6281.2529
+1121,"Research & Development",7655,6281.2529
+586,"Research & Development",7632,6281.2529
+724,"Research & Development",7625,6281.2529
+1421,"Research & Development",7553,6281.2529
+1971,"Research & Development",7510,6281.2529
+623,"Research & Development",7491,6281.2529
+145,"Research & Development",7484,6281.2529
+1459,"Research & Development",7446,6281.2529
+1553,"Research & Development",7441,6281.2529
+725,"Research & Development",7412,6281.2529
+605,"Research & Development",7406,6281.2529
+944,"Research & Development",7403,6281.2529
+1228,"Research & Development",7379,6281.2529
+112,"Research & Development",7260,6281.2529
+462,"Research & Development",7143,6281.2529
+1099,"Research & Development",7119,6281.2529
+1312,"Research & Development",7094,6281.2529
+1689,"Research & Development",7005,6281.2529
+1847,"Research & Development",6962,6281.2529
+969,"Research & Development",6949,6281.2529
+1728,"Research & Development",6883,6281.2529
+833,"Research & Development",6877,6281.2529
+1814,"Research & Development",6870,6281.2529
+1830,"Research & Development",6854,6281.2529
+1664,"Research & Development",6842,6281.2529
+1251,"Research & Development",6833,6281.2529
+1252,"Research & Development",6812,6281.2529
+764,"Research & Development",6811,6281.2529
+616,"Research & Development",6811,6281.2529
+275,"Research & Development",6804,6281.2529
+1132,"Research & Development",6782,6281.2529
+477,"Research & Development",6781,6281.2529
+482,"Research & Development",6755,6281.2529
+966,"Research & Development",6725,6281.2529
+1383,"Research & Development",6687,6281.2529
+1315,"Research & Development",6674,6281.2529
+282,"Research & Development",6673,6281.2529
+1955,"Research & Development",6667,6281.2529
+1473,"Research & Development",6651,6281.2529
+691,"Research & Development",6646,6281.2529
+1260,"Research & Development",6623,6281.2529
+924,"Research & Development",6586,6281.2529
+170,"Research & Development",6567,6281.2529
+271,"Research & Development",6553,6281.2529
+1514,"Research & Development",6549,6281.2529
+347,"Research & Development",6545,6281.2529
+496,"Research & Development",6540,6281.2529
+1724,"Research & Development",6516,6281.2529
+1822,"Research & Development",6513,6281.2529
+85,"Research & Development",6499,6281.2529
+1196,"Research & Development",6474,6281.2529
+1737,"Research & Development",6472,6281.2529
+40,"Research & Development",6465,6281.2529
+635,"Research & Development",6447,6281.2529
+341,"Research & Development",6434,6281.2529
+384,"Research & Development",6397,6281.2529
+1515,"Research & Development",6388,6281.2529
+1034,"Research & Development",6385,6281.2529
+1859,"Research & Development",6384,6281.2529
+1375,"Research & Development",6377,6281.2529
+460,"Research & Development",6347,6281.2529
+1985,"Research & Development",6323,6281.2529
+679,"Research & Development",6322,6281.2529
+2026,"Research & Development",6306,6281.2529
+1753,"Research & Development",6294,6281.2529
+837,"Research & Development",6288,6281.2529
+1282,Sales,19847,6959.1726
+1038,Sales,19845,6959.1726
+1740,Sales,19833,6959.1726
+1578,Sales,19586,6959.1726
+323,Sales,19517,6959.1726
+1591,Sales,19331,6959.1726
+329,Sales,19068,6959.1726
+38,Sales,18947,6959.1726
+1277,Sales,18824,6959.1726
+1280,Sales,18789,6959.1726
+1029,Sales,18303,6959.1726
+1267,Sales,18213,6959.1726
+558,Sales,18041,6959.1726
+1938,Sales,17875,6959.1726
+1045,Sales,17650,6959.1726
+1602,Sales,17567,6959.1726
+1124,Sales,17465,6959.1726
+992,Sales,17444,6959.1726
+1204,Sales,17048,6959.1726
+158,Sales,16959,6959.1726
+363,Sales,16872,6959.1726
+776,Sales,16856,6959.1726
+597,Sales,16835,6959.1726
+1527,Sales,16606,6959.1726
+625,Sales,16595,6959.1726
+851,Sales,16307,6959.1726
+1824,Sales,16291,6959.1726
+327,Sales,16064,6959.1726
+410,Sales,16015,6959.1726
+1676,Sales,15972,6959.1726
+23,Sales,15427,6959.1726
+981,Sales,14852,6959.1726
+568,Sales,14118,6959.1726
+131,Sales,13872,6959.1726
+746,Sales,13770,6959.1726
+1167,Sales,13758,6959.1726
+1372,Sales,13695,6959.1726
+298,Sales,13591,6959.1726
+404,Sales,13525,6959.1726
+1975,Sales,13341,6959.1726
+1039,Sales,13320,6959.1726
+1863,Sales,13225,6959.1726
+532,Sales,13212,6959.1726
+986,Sales,13194,6959.1726
+1138,Sales,13120,6959.1726
+1716,Sales,12936,6959.1726
+473,Sales,12504,6959.1726
+2056,Sales,12031,6959.1726
+1048,Sales,11904,6959.1726
+897,Sales,11836,6959.1726
+613,Sales,11557,6959.1726
+862,Sales,10934,6959.1726
+615,Sales,10932,6959.1726
+215,Sales,10855,6959.1726
+2055,Sales,10854,6959.1726
+1076,Sales,10798,6959.1726
+1453,Sales,10793,6959.1726
+864,Sales,10761,6959.1726
+1070,Sales,10686,6959.1726
+307,Sales,10609,6959.1726
+970,Sales,10609,6959.1726
+1391,Sales,10596,6959.1726
+729,Sales,10475,6959.1726
+244,Sales,10453,6959.1726
+1968,Sales,10448,6959.1726
+1815,Sales,10447,6959.1726
+2016,Sales,10422,6959.1726
+291,Sales,10400,6959.1726
+1243,Sales,10377,6959.1726
+1732,Sales,10368,6959.1726
+967,Sales,10325,6959.1726
+1639,Sales,10306,6959.1726
+573,Sales,10266,6959.1726
+106,Sales,10239,6959.1726
+1293,Sales,10231,6959.1726
+1457,Sales,10096,6959.1726
+1395,Sales,9998,6959.1726
+293,Sales,9981,6959.1726
+592,Sales,9980,6959.1726
+1582,Sales,9924,6959.1726
+1862,Sales,9907,6959.1726
+1950,Sales,9888,6959.1726
+1933,Sales,9854,6959.1726
+1324,Sales,9852,6959.1726
+154,Sales,9738,6959.1726
+1047,Sales,9725,6959.1726
+1562,Sales,9714,6959.1726
+1882,Sales,9713,6959.1726
+954,Sales,9705,6959.1726
+481,Sales,9699,6959.1726
+1833,Sales,9637,6959.1726
+118,Sales,9619,6959.1726
+1739,Sales,9610,6959.1726
+656,Sales,9602,6959.1726
+1100,Sales,9582,6959.1726
+1700,Sales,9525,6959.1726
+228,Sales,9419,6959.1726
+488,Sales,9355,6959.1726
+1425,Sales,9278,6959.1726
+1568,Sales,9250,6959.1726
+1708,Sales,9241,6959.1726
+174,Sales,9208,6959.1726
+1446,Sales,9204,6959.1726
+1318,Sales,9094,6959.1726
+580,Sales,9071,6959.1726
+74,Sales,9069,6959.1726
+207,Sales,8998,6959.1726
+1218,Sales,8966,6959.1726
+2037,Sales,8938,6959.1726
+302,Sales,8865,6959.1726
+626,Sales,8834,6959.1726
+314,Sales,8789,6959.1726
+1119,Sales,8740,6959.1726
+56,Sales,8726,6959.1726
+230,Sales,8686,6959.1726
+183,Sales,8639,6959.1726
+1951,Sales,8628,6959.1726
+1497,Sales,8620,6959.1726
+1758,Sales,8564,6959.1726
+1469,Sales,8463,6959.1726
+1319,Sales,8446,6959.1726
+567,Sales,8412,6959.1726
+1066,Sales,8396,6959.1726
+534,Sales,8392,6959.1726
+682,Sales,8381,6959.1726
+1268,Sales,8380,6959.1726
+1749,Sales,8346,6959.1726
+463,Sales,8268,6959.1726
+1588,Sales,8237,6959.1726
+1157,Sales,8224,6959.1726
+176,Sales,8189,6959.1726
+1761,Sales,8161,6959.1726
+712,Sales,8120,6959.1726
+1915,Sales,8103,6959.1726
+406,Sales,8020,6959.1726
+1801,Sales,7991,6959.1726
+312,Sales,7918,6959.1726
+985,Sales,7880,6959.1726
+1706,Sales,7847,6959.1726
+984,Sales,7823,6959.1726
+840,Sales,7654,6959.1726
+2024,Sales,7644,6959.1726
+904,Sales,7642,6959.1726
+283,Sales,7639,6959.1726
+81,Sales,7637,6959.1726
+513,Sales,7596,6959.1726
+789,Sales,7587,6959.1726
+438,Sales,7547,6959.1726
+1050,Sales,7525,6959.1726
+453,Sales,7457,6959.1726
+152,Sales,7428,6959.1726
+1125,Sales,7351,6959.1726
+1165,Sales,7336,6959.1726
+1869,Sales,7314,6959.1726
+204,Sales,7295,6959.1726
+982,Sales,7264,6959.1726
+1754,Sales,7140,6959.1726
+677,Sales,7104,6959.1726
+1535,Sales,7083,6959.1726
+1678,Sales,7082,6959.1726

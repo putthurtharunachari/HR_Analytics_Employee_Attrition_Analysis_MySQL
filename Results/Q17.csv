@@ -1,0 +1,1471 @@
+EmployeeNumber,Gender,Department,MonthlyIncome,SALARY_RANK
+1338,Male,"Human Resources",19717,1
+1625,Female,"Human Resources",19658,2
+1973,Male,"Human Resources",19636,3
+734,Male,"Human Resources",19189,4
+731,Male,"Human Resources",19141,5
+140,Female,"Human Resources",18844,6
+644,Male,"Human Resources",18200,7
+148,Female,"Human Resources",17328,8
+1408,Female,"Human Resources",16799,9
+1550,Male,"Human Resources",16437,10
+1352,Male,"Human Resources",14026,11
+698,Male,"Human Resources",10725,12
+1098,Male,"Human Resources",10482,13
+590,Female,"Human Resources",9950,14
+1744,Female,"Human Resources",9756,15
+2040,Female,"Human Resources",8837,16
+1419,Male,"Human Resources",7988,17
+1722,Male,"Human Resources",6430,18
+424,Male,"Human Resources",6410,19
+760,Female,"Human Resources",6389,20
+184,Male,"Human Resources",6347,21
+1231,Male,"Human Resources",6272,22
+1563,Male,"Human Resources",6077,23
+665,Female,"Human Resources",5985,24
+1642,Male,"Human Resources",5743,25
+909,Female,"Human Resources",5204,26
+103,Male,"Human Resources",5021,27
+869,Male,"Human Resources",4936,28
+1289,Male,"Human Resources",4490,29
+1164,Male,"Human Resources",4323,30
+1794,Male,"Human Resources",4071,31
+1890,Male,"Human Resources",3886,32
+847,Male,"Human Resources",3737,33
+1207,Male,"Human Resources",3600,34
+1778,Male,"Human Resources",3539,35
+1314,Female,"Human Resources",3423,36
+1683,Female,"Human Resources",3195,37
+1972,Male,"Human Resources",2991,38
+1842,Male,"Human Resources",2956,39
+177,Female,"Human Resources",2942,40
+1944,Female,"Human Resources",2863,41
+1152,Male,"Human Resources",2844,42
+1865,Male,"Human Resources",2804,43
+1467,Female,"Human Resources",2742,44
+608,Female,"Human Resources",2741,45
+1858,Male,"Human Resources",2706,46
+470,Male,"Human Resources",2696,47
+1805,Male,"Human Resources",2592,48
+566,Male,"Human Resources",2564,49
+878,Male,"Human Resources",2342,50
+1844,Male,"Human Resources",2335,51
+910,Male,"Human Resources",2277,52
+321,Male,"Human Resources",2267,53
+1987,Female,"Human Resources",2187,54
+1747,Female,"Human Resources",2180,55
+1049,Male,"Human Resources",2177,56
+1818,Female,"Human Resources",2148,57
+1746,Male,"Human Resources",2145,58
+829,Male,"Human Resources",2143,59
+1461,Female,"Human Resources",2109,60
+133,Male,"Human Resources",2073,61
+1499,Male,"Human Resources",2064,62
+1714,Male,"Human Resources",1555,63
+259,Male,"Research & Development",19999,1
+1035,Female,"Research & Development",19973,2
+1191,Female,"Research & Development",19943,3
+226,Female,"Research & Development",19926,4
+787,Male,"Research & Development",19859,5
+1255,Male,"Research & Development",19740,6
+1423,Female,"Research & Development",19701,7
+1867,Male,"Research & Development",19665,8
+1069,Male,"Research & Development",19627,9
+1128,Male,"Research & Development",19626,10
+1595,Male,"Research & Development",19613,11
+549,Female,"Research & Development",19566,12
+58,Female,"Research & Development",19545,13
+162,Male,"Research & Development",19537,14
+671,Male,"Research & Development",19513,15
+638,Male,"Research & Development",19502,16
+352,Male,"Research & Development",19436,17
+2022,Male,"Research & Development",19431,18
+999,Male,"Research & Development",19419,19
+522,Male,"Research & Development",19406,20
+1866,Female,"Research & Development",19392,21
+1789,Male,"Research & Development",19328,22
+444,Male,"Research & Development",19272,23
+825,Male,"Research & Development",19246,24
+1061,Male,"Research & Development",19237,25
+319,Male,"Research & Development",19232,26
+336,Male,"Research & Development",19202,27
+531,Male,"Research & Development",19197,28
+1288,Male,"Research & Development",19190,29
+1336,Female,"Research & Development",19187,30
+1941,Male,"Research & Development",19161,31
+385,Male,"Research & Development",19144,32
+32,Female,"Research & Development",19094,33
+1217,Male,"Research & Development",19081,34
+1608,Female,"Research & Development",19049,35
+374,Male,"Research & Development",19045,36
+1770,Male,"Research & Development",19038,37
+253,Female,"Research & Development",19033,38
+2031,Male,"Research & Development",18880,39
+80,Female,"Research & Development",18740,40
+254,Male,"Research & Development",18722,41
+1256,Male,"Research & Development",18711,42
+396,Female,"Research & Development",18665,43
+1201,Female,"Research & Development",18606,44
+809,Male,"Research & Development",18430,45
+447,Male,"Research & Development",18300,46
+1263,Male,"Research & Development",18265,47
+141,Female,"Research & Development",18172,48
+1306,Female,"Research & Development",18061,49
+905,Male,"Research & Development",17924,50
+1334,Male,"Research & Development",17861,51
+575,Male,"Research & Development",17861,52
+1215,Female,"Research & Development",17856,53
+1250,Male,"Research & Development",17779,54
+1109,Male,"Research & Development",17665,55
+815,Male,"Research & Development",17639,56
+1666,Male,"Research & Development",17603,57
+386,Male,"Research & Development",17584,58
+1665,Female,"Research & Development",17426,59
+997,Male,"Research & Development",17399,60
+1422,Female,"Research & Development",17328,61
+199,Male,"Research & Development",17181,62
+1900,Female,"Research & Development",17174,63
+1443,Female,"Research & Development",17169,64
+843,Male,"Research & Development",17159,65
+1307,Female,"Research & Development",17123,66
+976,Male,"Research & Development",17099,67
+429,Male,"Research & Development",17068,68
+569,Male,"Research & Development",17046,69
+1485,Male,"Research & Development",17007,70
+1116,Male,"Research & Development",16885,71
+1317,Female,"Research & Development",16880,72
+1892,Male,"Research & Development",16823,73
+264,Male,"Research & Development",16792,74
+1074,Male,"Research & Development",16756,75
+820,Female,"Research & Development",16752,76
+1719,Female,"Research & Development",16704,77
+505,Female,"Research & Development",16659,78
+661,Male,"Research & Development",16627,79
+1472,Male,"Research & Development",16598,80
+546,Female,"Research & Development",16555,81
+1430,Female,"Research & Development",16422,82
+1655,Female,"Research & Development",16413,83
+1523,Male,"Research & Development",16328,84
+612,Female,"Research & Development",16184,85
+1264,Female,"Research & Development",16124,86
+1520,Female,"Research & Development",16032,87
+468,Female,"Research & Development",15992,88
+1837,Male,"Research & Development",15787,89
+664,Female,"Research & Development",15402,90
+1677,Male,"Research & Development",15379,91
+1644,Male,"Research & Development",15202,92
+730,Male,"Research & Development",14814,93
+84,Female,"Research & Development",14756,94
+1424,Male,"Research & Development",14732,95
+1539,Male,"Research & Development",14411,96
+520,Male,"Research & Development",14336,97
+901,Female,"Research & Development",14275,98
+1005,Male,"Research & Development",13973,99
+1661,Female,"Research & Development",13966,100
+431,Female,"Research & Development",13964,101
+867,Female,"Research & Development",13826,102
+1468,Male,"Research & Development",13757,103
+2017,Female,"Research & Development",13744,104
+258,Female,"Research & Development",13734,105
+1032,Female,"Research & Development",13726,106
+337,Male,"Research & Development",13675,107
+102,Male,"Research & Development",13664,108
+582,Male,"Research & Development",13610,109
+380,Female,"Research & Development",13603,110
+950,Female,"Research & Development",13582,111
+1278,Male,"Research & Development",13577,112
+2034,Female,"Research & Development",13570,113
+126,Female,"Research & Development",13549,114
+119,Male,"Research & Development",13503,115
+1166,Female,"Research & Development",13499,116
+372,Male,"Research & Development",13496,117
+1800,Male,"Research & Development",13464,118
+73,Female,"Research & Development",13458,119
+1373,Male,"Research & Development",13402,120
+1911,Male,"Research & Development",13348,121
+1656,Female,"Research & Development",13269,122
+1401,Female,"Research & Development",13247,123
+101,Male,"Research & Development",13245,124
+601,Female,"Research & Development",13237,125
+2015,Female,"Research & Development",13206,126
+1242,Female,"Research & Development",13191,127
+1367,Female,"Research & Development",13142,128
+1786,Female,"Research & Development",13116,129
+1775,Female,"Research & Development",12965,130
+844,Male,"Research & Development",12808,131
+1026,Female,"Research & Development",12742,132
+296,Male,"Research & Development",12490,133
+306,Male,"Research & Development",12185,134
+1127,Male,"Research & Development",12169,135
+421,Female,"Research & Development",12061,136
+381,Female,"Research & Development",11996,137
+28,Female,"Research & Development",11994,138
+2000,Female,"Research & Development",11957,139
+564,Male,"Research & Development",11935,140
+1321,Female,"Research & Development",11916,141
+428,Female,"Research & Development",11878,142
+376,Male,"Research & Development",11849,143
+742,Female,"Research & Development",11713,144
+817,Male,"Research & Development",11691,145
+153,Female,"Research & Development",11631,146
+461,Male,"Research & Development",11510,147
+1015,Female,"Research & Development",11416,148
+1606,Male,"Research & Development",11245,149
+1516,Male,"Research & Development",11244,150
+727,Female,"Research & Development",11159,151
+762,Male,"Research & Development",11103,152
+1979,Female,"Research & Development",11031,153
+1024,Male,"Research & Development",10999,154
+1096,Male,"Research & Development",10976,155
+499,Male,"Research & Development",10965,156
+343,Female,"Research & Development",10938,157
+1397,Male,"Research & Development",10920,158
+899,Male,"Research & Development",10903,159
+1697,Male,"Research & Development",10883,160
+1043,Female,"Research & Development",10880,161
+1460,Male,"Research & Development",10851,162
+1007,Male,"Research & Development",10845,163
+1126,Female,"Research & Development",10820,164
+1712,Male,"Research & Development",10748,165
+1013,Female,"Research & Development",10739,166
+880,Female,"Research & Development",10685,167
+124,Male,"Research & Development",10673,168
+179,Male,"Research & Development",10650,169
+581,Male,"Research & Development",10648,170
+940,Female,"Research & Development",10552,171
+624,Female,"Research & Development",10527,172
+1283,Male,"Research & Development",10512,173
+1245,Female,"Research & Development",10502,174
+491,Male,"Research & Development",10496,175
+1484,Male,"Research & Development",10466,176
+1118,Male,"Research & Development",10445,177
+1628,Female,"Research & Development",10435,178
+1014,Female,"Research & Development",10388,179
+1827,Female,"Research & Development",10333,180
+1092,Male,"Research & Development",10322,181
+165,Female,"Research & Development",10312,182
+1182,Male,"Research & Development",10274,183
+1237,Female,"Research & Development",10252,184
+36,Female,"Research & Development",10248,185
+845,Male,"Research & Development",10221,186
+1496,Male,"Research & Development",10209,187
+1572,Female,"Research & Development",10169,188
+1547,Male,"Research & Development",10124,189
+83,Female,"Research & Development",10096,190
+342,Male,"Research & Development",10048,191
+1360,Female,"Research & Development",10008,192
+2062,Male,"Research & Development",9991,193
+451,Female,"Research & Development",9985,194
+20,Female,"Research & Development",9980,195
+1084,Male,"Research & Development",9957,196
+2057,Male,"Research & Development",9936,197
+70,Male,"Research & Development",9884,198
+634,Female,"Research & Development",9824,199
+587,Male,"Research & Development",9824,200
+86,Male,"Research & Development",9724,201
+1544,Female,"Research & Development",9715,202
+1966,Male,"Research & Development",9679,203
+1816,Female,"Research & Development",9667,204
+417,Male,"Research & Development",9613,205
+256,Male,"Research & Development",9547,206
+12,Male,"Research & Development",9526,207
+223,Male,"Research & Development",9439,208
+689,Male,"Research & Development",9434,209
+288,Male,"Research & Development",9396,210
+1465,Male,"Research & Development",9380,211
+1412,Male,"Research & Development",9362,212
+442,Female,"Research & Development",8943,213
+1821,Female,"Research & Development",8926,214
+1073,Female,"Research & Development",8858,215
+1590,Male,"Research & Development",8853,216
+699,Male,"Research & Development",8847,217
+1088,Female,"Research & Development",8823,218
+733,Male,"Research & Development",8793,219
+1082,Male,"Research & Development",8722,220
+1993,Male,"Research & Development",8633,221
+717,Female,"Research & Development",8621,222
+1529,Female,"Research & Development",8606,223
+1857,Male,"Research & Development",8578,224
+1344,Male,"Research & Development",8500,225
+292,Male,"Research & Development",8474,226
+1525,Female,"Research & Development",8376,227
+1790,Male,"Research & Development",8321,228
+464,Male,"Research & Development",8095,229
+1651,Female,"Research & Development",8008,230
+1295,Female,"Research & Development",7978,231
+543,Male,"Research & Development",7969,232
+1641,Female,"Research & Development",7945,233
+1363,Male,"Research & Development",7898,234
+1703,Female,"Research & Development",7879,235
+743,Female,"Research & Development",7861,236
+1133,Male,"Research & Development",7779,237
+1638,Female,"Research & Development",7756,238
+1103,Male,"Research & Development",7756,239
+692,Male,"Research & Development",7725,240
+1121,Female,"Research & Development",7655,241
+586,Male,"Research & Development",7632,242
+724,Female,"Research & Development",7625,243
+1421,Female,"Research & Development",7553,244
+1971,Male,"Research & Development",7510,245
+623,Female,"Research & Development",7491,246
+145,Female,"Research & Development",7484,247
+1459,Female,"Research & Development",7446,248
+1553,Male,"Research & Development",7441,249
+725,Female,"Research & Development",7412,250
+605,Male,"Research & Development",7406,251
+944,Female,"Research & Development",7403,252
+1228,Male,"Research & Development",7379,253
+112,Male,"Research & Development",7260,254
+462,Female,"Research & Development",7143,255
+1099,Male,"Research & Development",7119,256
+1312,Female,"Research & Development",7094,257
+1689,Male,"Research & Development",7005,258
+1847,Female,"Research & Development",6962,259
+969,Female,"Research & Development",6949,260
+1728,Male,"Research & Development",6883,261
+833,Female,"Research & Development",6877,262
+1814,Male,"Research & Development",6870,263
+1830,Female,"Research & Development",6854,264
+1664,Male,"Research & Development",6842,265
+1251,Male,"Research & Development",6833,266
+1252,Female,"Research & Development",6812,267
+764,Female,"Research & Development",6811,268
+616,Female,"Research & Development",6811,269
+275,Male,"Research & Development",6804,270
+1132,Male,"Research & Development",6782,271
+477,Male,"Research & Development",6781,272
+482,Male,"Research & Development",6755,273
+966,Female,"Research & Development",6725,274
+1383,Female,"Research & Development",6687,275
+1315,Female,"Research & Development",6674,276
+282,Male,"Research & Development",6673,277
+1955,Female,"Research & Development",6667,278
+1473,Male,"Research & Development",6651,279
+691,Male,"Research & Development",6646,280
+1260,Male,"Research & Development",6623,281
+924,Male,"Research & Development",6586,282
+170,Female,"Research & Development",6567,283
+271,Male,"Research & Development",6553,284
+1514,Male,"Research & Development",6549,285
+347,Female,"Research & Development",6545,286
+496,Male,"Research & Development",6540,287
+1724,Female,"Research & Development",6516,288
+1822,Female,"Research & Development",6513,289
+85,Male,"Research & Development",6499,290
+1196,Female,"Research & Development",6474,291
+1737,Male,"Research & Development",6472,292
+40,Male,"Research & Development",6465,293
+635,Female,"Research & Development",6447,294
+341,Male,"Research & Development",6434,295
+384,Female,"Research & Development",6397,296
+1515,Male,"Research & Development",6388,297
+1034,Male,"Research & Development",6385,298
+1859,Male,"Research & Development",6384,299
+1375,Female,"Research & Development",6377,300
+460,Male,"Research & Development",6347,301
+1985,Female,"Research & Development",6323,302
+679,Female,"Research & Development",6322,303
+2026,Male,"Research & Development",6306,304
+1753,Male,"Research & Development",6294,305
+837,Male,"Research & Development",6288,306
+273,Male,"Research & Development",6261,307
+96,Male,"Research & Development",6220,308
+1389,Male,"Research & Development",6179,309
+78,Male,"Research & Development",6162,310
+830,Female,"Research & Development",6162,311
+1587,Female,"Research & Development",6142,312
+757,Female,"Research & Development",6142,313
+2064,Male,"Research & Development",6142,314
+211,Male,"Research & Development",6132,315
+548,Female,"Research & Development",6091,316
+147,Male,"Research & Development",6074,317
+827,Female,"Research & Development",6062,318
+466,Male,"Research & Development",6032,319
+77,Male,"Research & Development",5993,320
+803,Female,"Research & Development",5980,321
+474,Male,"Research & Development",5974,322
+1970,Male,"Research & Development",5968,323
+339,Male,"Research & Development",5957,324
+852,Male,"Research & Development",5933,325
+261,Male,"Research & Development",5916,326
+76,Male,"Research & Development",5915,327
+304,Male,"Research & Development",5914,328
+1888,Female,"Research & Development",5906,329
+1555,Female,"Research & Development",5878,330
+961,Female,"Research & Development",5855,331
+1766,Male,"Research & Development",5811,332
+1435,Male,"Research & Development",5810,333
+441,Female,"Research & Development",5775,334
+1635,Female,"Research & Development",5770,335
+1611,Female,"Research & Development",5769,336
+1631,Male,"Research & Development",5768,337
+1804,Male,"Research & Development",5762,338
+1932,Male,"Research & Development",5747,339
+393,Male,"Research & Development",5745,340
+1161,Female,"Research & Development",5731,341
+2049,Male,"Research & Development",5689,342
+663,Male,"Research & Development",5679,343
+419,Female,"Research & Development",5674,344
+412,Male,"Research & Development",5661,345
+422,Male,"Research & Development",5660,346
+202,Female,"Research & Development",5605,347
+367,Male,"Research & Development",5582,348
+630,Male,"Research & Development",5577,349
+902,Female,"Research & Development",5562,350
+1594,Male,"Research & Development",5562,351
+1727,Male,"Research & Development",5562,352
+1803,Male,"Research & Development",5538,353
+998,Female,"Research & Development",5488,354
+799,Female,"Research & Development",5485,355
+1580,Male,"Research & Development",5484,356
+408,Male,"Research & Development",5482,357
+1018,Male,"Research & Development",5472,358
+1671,Male,"Research & Development",5470,359
+1934,Male,"Research & Development",5467,360
+1392,Female,"Research & Development",5467,361
+1658,Female,"Research & Development",5433,362
+1377,Male,"Research & Development",5429,363
+389,Male,"Research & Development",5415,364
+1998,Male,"Research & Development",5410,365
+1294,Female,"Research & Development",5410,366
+1922,Male,"Research & Development",5399,367
+64,Male,"Research & Development",5381,368
+1618,Male,"Research & Development",5377,369
+1954,Male,"Research & Development",5373,370
+1369,Female,"Research & Development",5363,371
+1682,Male,"Research & Development",5347,372
+1807,Male,"Research & Development",5346,373
+1184,Male,"Research & Development",5343,374
+107,Female,"Research & Development",5329,375
+1997,Male,"Research & Development",5321,376
+772,Male,"Research & Development",5309,377
+1654,Male,"Research & Development",5295,378
+1763,Male,"Research & Development",5294,379
+270,Female,"Research & Development",5265,380
+487,Female,"Research & Development",5258,381
+448,Female,"Research & Development",5257,382
+1736,Female,"Research & Development",5238,383
+13,Male,"Research & Development",5237,384
+894,Female,"Research & Development",5231,385
+823,Female,"Research & Development",5228,386
+425,Male,"Research & Development",5210,387
+1621,Male,"Research & Development",5208,388
+1549,Male,"Research & Development",5207,389
+1653,Male,"Research & Development",5206,390
+865,Female,"Research & Development",5175,391
+139,Male,"Research & Development",5163,392
+1936,Male,"Research & Development",5151,393
+2025,Female,"Research & Development",5131,394
+2,Male,"Research & Development",5130,395
+104,Male,"Research & Development",5126,396
+775,Female,"Research & Development",5121,397
+2008,Male,"Research & Development",5098,398
+832,Male,"Research & Development",5094,399
+771,Female,"Research & Development",5093,400
+574,Female,"Research & Development",5070,401
+987,Male,"Research & Development",5067,402
+1597,Male,"Research & Development",5063,403
+1150,Male,"Research & Development",5056,404
+439,Female,"Research & Development",5055,405
+1633,Female,"Research & Development",5042,406
+1903,Male,"Research & Development",5033,407
+1025,Female,"Research & Development",5003,408
+1956,Male,"Research & Development",5003,409
+1235,Female,"Research & Development",4998,410
+1745,Female,"Research & Development",4968,411
+161,Female,"Research & Development",4963,412
+433,Male,"Research & Development",4941,413
+178,Male,"Research & Development",4941,414
+1704,Male,"Research & Development",4930,415
+1483,Male,"Research & Development",4900,416
+350,Female,"Research & Development",4898,417
+1309,Male,"Research & Development",4883,418
+2009,Female,"Research & Development",4878,419
+1622,Female,"Research & Development",4877,420
+287,Male,"Research & Development",4876,421
+1599,Male,"Research & Development",4876,422
+450,Female,"Research & Development",4869,423
+1573,Male,"Research & Development",4855,424
+1542,Male,"Research & Development",4841,425
+1052,Male,"Research & Development",4834,426
+423,Male,"Research & Development",4821,427
+550,Female,"Research & Development",4810,428
+138,Female,"Research & Development",4809,429
+1509,Female,"Research & Development",4789,430
+1886,Female,"Research & Development",4788,431
+2027,Male,"Research & Development",4787,432
+1033,Female,"Research & Development",4777,433
+872,Male,"Research & Development",4775,434
+1870,Female,"Research & Development",4774,435
+1940,Male,"Research & Development",4771,436
+1158,Male,"Research & Development",4766,437
+920,Female,"Research & Development",4765,438
+390,Male,"Research & Development",4741,439
+171,Female,"Research & Development",4739,440
+1668,Male,"Research & Development",4735,441
+1615,Male,"Research & Development",4724,442
+1586,Male,"Research & Development",4723,443
+957,Male,"Research & Development",4721,444
+1298,Female,"Research & Development",4695,445
+715,Male,"Research & Development",4680,446
+949,Male,"Research & Development",4678,447
+1614,Female,"Research & Development",4663,448
+1346,Male,"Research & Development",4661,449
+1311,Female,"Research & Development",4627,450
+1094,Male,"Research & Development",4621,451
+1981,Male,"Research & Development",4617,452
+1080,Female,"Research & Development",4615,453
+536,Male,"Research & Development",4558,454
+547,Female,"Research & Development",4556,455
+721,Female,"Research & Development",4553,456
+1225,Male,"Research & Development",4541,457
+1322,Male,"Research & Development",4534,458
+551,Female,"Research & Development",4523,459
+526,Female,"Research & Development",4522,460
+1101,Female,"Research & Development",4508,461
+151,Female,"Research & Development",4505,462
+397,Male,"Research & Development",4485,463
+1195,Female,"Research & Development",4477,464
+250,Female,"Research & Development",4450,465
+529,Female,"Research & Development",4449,466
+1829,Female,"Research & Development",4448,467
+972,Male,"Research & Development",4447,468
+1285,Female,"Research & Development",4444,469
+1980,Female,"Research & Development",4440,470
+836,Male,"Research & Development",4434,471
+269,Female,"Research & Development",4425,472
+98,Female,"Research & Development",4424,473
+1180,Female,"Research & Development",4422,474
+1177,Male,"Research & Development",4420,475
+2068,Male,"Research & Development",4404,476
+1707,Male,"Research & Development",4401,477
+828,Male,"Research & Development",4382,478
+804,Female,"Research & Development",4381,479
+1009,Female,"Research & Development",4377,480
+1662,Female,"Research & Development",4374,481
+792,Female,"Research & Development",4364,482
+308,Male,"Research & Development",4345,483
+793,Female,"Research & Development",4335,484
+1976,Male,"Research & Development",4332,485
+110,Male,"Research & Development",4325,486
+1545,Male,"Research & Development",4320,487
+208,Male,"Research & Development",4319,488
+193,Female,"Research & Development",4317,489
+524,Female,"Research & Development",4306,490
+274,Male,"Research & Development",4298,491
+1543,Male,"Research & Development",4285,492
+1885,Male,"Research & Development",4284,493
+1420,Male,"Research & Development",4284,494
+1148,Male,"Research & Development",4272,495
+611,Male,"Research & Development",4262,496
+791,Male,"Research & Development",4258,497
+241,Female,"Research & Development",4257,498
+1350,Male,"Research & Development",4249,499
+807,Female,"Research & Development",4244,500
+1022,Male,"Research & Development",4240,501
+577,Male,"Research & Development",4230,502
+1027,Female,"Research & Development",4227,503
+1809,Male,"Research & Development",4213,504
+190,Female,"Research & Development",4200,505
+518,Male,"Research & Development",4197,506
+1881,Male,"Research & Development",4197,507
+15,Female,"Research & Development",4193,508
+926,Female,"Research & Development",4171,509
+117,Male,"Research & Development",4152,510
+1011,Female,"Research & Development",4148,511
+1630,Female,"Research & Development",4148,512
+2014,Male,"Research & Development",4108,513
+1062,Female,"Research & Development",4107,514
+659,Female,"Research & Development",4089,515
+1574,Male,"Research & Development",4087,516
+1537,Female,"Research & Development",4084,517
+1402,Female,"Research & Development",4081,518
+1552,Male,"Research & Development",4069,519
+1619,Male,"Research & Development",4066,520
+1501,Male,"Research & Development",4035,521
+1140,Male,"Research & Development",4033,522
+538,Male,"Research & Development",4031,523
+2053,Male,"Research & Development",4025,524
+1046,Female,"Research & Development",4025,525
+942,Female,"Research & Development",4014,526
+75,Female,"Research & Development",4014,527
+57,Female,"Research & Development",4011,528
+26,Female,"Research & Development",4011,529
+369,Male,"Research & Development",4000,530
+1684,Male,"Research & Development",3989,531
+1696,Male,"Research & Development",3986,532
+455,Male,"Research & Development",3983,533
+1916,Female,"Research & Development",3978,534
+1992,Male,"Research & Development",3977,535
+1449,Male,"Research & Development",3975,536
+1860,Male,"Research & Development",3968,537
+1083,Male,"Research & Development",3955,538
+24,Male,"Research & Development",3944,539
+1640,Female,"Research & Development",3936,540
+246,Female,"Research & Development",3929,541
+340,Female,"Research & Development",3920,542
+33,Female,"Research & Development",3919,543
+1028,Male,"Research & Development",3917,544
+1725,Male,"Research & Development",3907,545
+1310,Male,"Research & Development",3904,546
+1407,Male,"Research & Development",3904,547
+1871,Male,"Research & Development",3902,548
+593,Male,"Research & Development",3894,549
+1296,Male,"Research & Development",3867,550
+1502,Female,"Research & Development",3838,551
+806,Male,"Research & Development",3833,552
+497,Male,"Research & Development",3816,553
+277,Male,"Research & Development",3815,554
+1852,Male,"Research & Development",3812,555
+2054,Female,"Research & Development",3785,556
+578,Female,"Research & Development",3780,557
+861,Male,"Research & Development",3761,558
+1249,Female,"Research & Development",3760,559
+1646,Female,"Research & Development",3760,560
+602,Female,"Research & Development",3755,561
+1989,Male,"Research & Development",3748,562
+1010,Male,"Research & Development",3743,563
+331,Male,"Research & Development",3730,564
+1464,Male,"Research & Development",3722,565
+744,Male,"Research & Development",3708,566
+1782,Female,"Research & Development",3702,567
+452,Male,"Research & Development",3697,568
+1257,Male,"Research & Development",3692,569
+1106,Male,"Research & Development",3691,570
+249,Male,"Research & Development",3690,571
+407,Male,"Research & Development",3688,572
+652,Male,"Research & Development",3681,573
+1480,Female,"Research & Development",3673,574
+1358,Male,"Research & Development",3669,575
+1097,Female,"Research & Development",3660,576
+1458,Female,"Research & Development",3646,577
+1002,Male,"Research & Development",3633,578
+1411,Female,"Research & Development",3629,579
+649,Male,"Research & Development",3622,580
+964,Male,"Research & Development",3617,581
+1173,Male,"Research & Development",3597,582
+1834,Female,"Research & Development",3591,583
+887,Female,"Research & Development",3580,584
+1241,Male,"Research & Development",3579,585
+1417,Male,"Research & Development",3578,586
+267,Male,"Research & Development",3564,587
+1340,Male,"Research & Development",3544,588
+1694,Male,"Research & Development",3537,589
+1647,Female,"Research & Development",3517,590
+1291,Male,"Research & Development",3506,591
+784,Male,"Research & Development",3505,592
+1440,Male,"Research & Development",3500,593
+1224,Male,"Research & Development",3491,594
+364,Male,"Research & Development",3485,595
+355,Male,"Research & Development",3479,596
+1721,Male,"Research & Development",3477,597
+7,Male,"Research & Development",3468,598
+440,Male,"Research & Development",3464,599
+995,Female,"Research & Development",3452,600
+486,Female,"Research & Development",3452,601
+192,Male,"Research & Development",3452,602
+521,Female,"Research & Development",3448,603
+1751,Female,"Research & Development",3445,604
+65,Male,"Research & Development",3441,605
+1720,Male,"Research & Development",3433,606
+854,Male,"Research & Development",3424,607
+1438,Male,"Research & Development",3420,608
+1475,Male,"Research & Development",3420,609
+51,Female,"Research & Development",3419,610
+584,Male,"Research & Development",3408,611
+1596,Male,"Research & Development",3407,612
+90,Male,"Research & Development",3388,613
+1802,Female,"Research & Development",3377,614
+1085,Female,"Research & Development",3376,615
+2007,Male,"Research & Development",3375,616
+702,Male,"Research & Development",3348,617
+214,Female,"Research & Development",3346,618
+1299,Female,"Research & Development",3339,619
+335,Male,"Research & Development",3319,620
+1607,Female,"Research & Development",3312,621
+395,Female,"Research & Development",3310,622
+1687,Female,"Research & Development",3306,623
+21,Male,"Research & Development",3298,624
+1735,Female,"Research & Development",3295,625
+1447,Female,"Research & Development",3294,626
+1143,Female,"Research & Development",3291,627
+797,Female,"Research & Development",3280,628
+379,Male,"Research & Development",3230,629
+1415,Male,"Research & Development",3229,630
+716,Male,"Research & Development",3221,631
+316,Female,"Research & Development",3212,632
+1617,Female,"Research & Development",3211,633
+373,Male,"Research & Development",3210,634
+197,Female,"Research & Development",3204,635
+1136,Male,"Research & Development",3201,636
+1216,Male,"Research & Development",3196,637
+1513,Female,"Research & Development",3180,638
+1494,Male,"Research & Development",3172,639
+888,Male,"Research & Development",3162,640
+1471,Male,"Research & Development",3162,641
+392,Male,"Research & Development",3161,642
+813,Female,"Research & Development",3149,643
+1798,Male,"Research & Development",3143,644
+1192,Female,"Research & Development",3131,645
+1623,Male,"Research & Development",3117,646
+510,Male,"Research & Development",3102,647
+239,Male,"Research & Development",3072,648
+334,Male,"Research & Development",3072,649
+1627,Male,"Research & Development",3069,650
+8,Male,"Research & Development",3068,651
+1948,Male,"Research & Development",3065,652
+233,Male,"Research & Development",3058,653
+773,Male,"Research & Development",3057,654
+1771,Male,"Research & Development",3055,655
+231,Male,"Research & Development",3038,656
+97,Female,"Research & Development",3038,657
+515,Female,"Research & Development",3034,658
+1198,Male,"Research & Development",3033,659
+61,Male,"Research & Development",3022,660
+1431,Male,"Research & Development",2996,661
+1394,Male,"Research & Development",2996,662
+1269,Female,"Research & Development",2994,663
+1115,Male,"Research & Development",2979,664
+2052,Female,"Research & Development",2977,665
+1709,Female,"Research & Development",2974,666
+960,Male,"Research & Development",2973,667
+1577,Male,"Research & Development",2972,668
+31,Male,"Research & Development",2960,669
+134,Male,"Research & Development",2956,670
+1409,Female,"Research & Development",2950,671
+1071,Female,"Research & Development",2942,672
+1200,Male,"Research & Development",2936,673
+1854,Male,"Research & Development",2936,674
+22,Male,"Research & Development",2935,675
+1893,Female,"Research & Development",2933,676
+1755,Male,"Research & Development",2932,677
+1701,Female,"Research & Development",2929,678
+137,Female,"Research & Development",2926,679
+16,Male,"Research & Development",2911,680
+338,Female,"Research & Development",2911,681
+5,Female,"Research & Development",2909,682
+465,Male,"Research & Development",2904,683
+1969,Female,"Research & Development",2897,684
+143,Male,"Research & Development",2889,685
+560,Female,"Research & Development",2886,686
+647,Female,"Research & Development",2886,687
+1275,Male,"Research & Development",2875,688
+144,Female,"Research & Development",2871,689
+1952,Male,"Research & Development",2867,690
+1729,Male,"Research & Development",2862,691
+105,Male,"Research & Development",2859,692
+1203,Male,"Research & Development",2853,693
+1297,Female,"Research & Development",2838,694
+2010,Female,"Research & Development",2837,695
+657,Female,"Research & Development",2836,696
+155,Female,"Research & Development",2835,697
+1060,Male,"Research & Development",2821,698
+705,Male,"Research & Development",2819,699
+874,Male,"Research & Development",2818,700
+1605,Female,"Research & Development",2814,701
+1001,Female,"Research & Development",2811,702
+1949,Male,"Research & Development",2810,703
+2048,Male,"Research & Development",2809,704
+939,Male,"Research & Development",2799,705
+911,Male,"Research & Development",2795,706
+359,Male,"Research & Development",2794,707
+1999,Male,"Research & Development",2782,708
+802,Female,"Research & Development",2782,709
+1238,Male,"Research & Development",2781,710
+927,Female,"Research & Development",2778,711
+150,Male,"Research & Development",2774,712
+675,Male,"Research & Development",2773,713
+579,Male,"Research & Development",2768,714
+1768,Male,"Research & Development",2766,715
+752,Male,"Research & Development",2759,716
+252,Female,"Research & Development",2756,717
+1234,Female,"Research & Development",2743,718
+1042,Female,"Research & Development",2743,719
+281,Male,"Research & Development",2741,720
+1221,Male,"Research & Development",2741,721
+639,Male,"Research & Development",2725,722
+353,Male,"Research & Development",2723,723
+198,Male,"Research & Development",2720,724
+710,Male,"Research & Development",2720,725
+1764,Male,"Research & Development",2718,726
+221,Male,"Research & Development",2713,727
+328,Female,"Research & Development",2707,728
+1826,Male,"Research & Development",2705,729
+1154,Male,"Research & Development",2703,730
+94,Male,"Research & Development",2703,731
+824,Male,"Research & Development",2700,732
+426,Male,"Research & Development",2695,733
+812,Male,"Research & Development",2694,734
+11,Male,"Research & Development",2693,735
+923,Female,"Research & Development",2693,736
+683,Male,"Research & Development",2691,737
+1601,Male,"Research & Development",2690,738
+780,Male,"Research & Development",2686,739
+1006,Male,"Research & Development",2684,740
+10,Female,"Research & Development",2670,741
+1873,Male,"Research & Development",2662,742
+18,Male,"Research & Development",2661,743
+2003,Male,"Research & Development",2660,744
+686,Female,"Research & Development",2659,745
+297,Female,"Research & Development",2657,746
+493,Male,"Research & Development",2657,747
+544,Male,"Research & Development",2654,748
+1982,Male,"Research & Development",2647,749
+46,Female,"Research & Development",2645,750
+194,Female,"Research & Development",2632,751
+1279,Female,"Research & Development",2625,752
+305,Female,"Research & Development",2622,753
+662,Female,"Research & Development",2619,754
+159,Male,"Research & Development",2613,755
+1382,Male,"Research & Development",2610,756
+1160,Male,"Research & Development",2610,757
+1016,Female,"Research & Development",2600,758
+1111,Male,"Research & Development",2596,759
+351,Female,"Research & Development",2593,760
+1674,Female,"Research & Development",2587,761
+1907,Male,"Research & Development",2587,762
+1265,Female,"Research & Development",2585,763
+1648,Male,"Research & Development",2580,764
+517,Female,"Research & Development",2576,765
+2061,Male,"Research & Development",2571,766
+1693,Male,"Research & Development",2570,767
+224,Male,"Research & Development",2566,768
+571,Female,"Research & Development",2564,769
+1504,Male,"Research & Development",2561,770
+856,Female,"Research & Development",2559,771
+1258,Male,"Research & Development",2559,772
+913,Male,"Research & Development",2559,773
+838,Female,"Research & Development",2553,774
+1193,Male,"Research & Development",2552,775
+565,Female,"Research & Development",2546,776
+1918,Male,"Research & Development",2544,777
+501,Female,"Research & Development",2543,778
+1162,Male,"Research & Development",2539,779
+912,Female,"Research & Development",2532,780
+169,Male,"Research & Development",2523,781
+958,Male,"Research & Development",2519,782
+1259,Male,"Research & Development",2517,783
+875,Male,"Research & Development",2515,784
+1175,Female,"Research & Development",2515,785
+1120,Female,"Research & Development",2514,786
+826,Female,"Research & Development",2506,787
+95,Male,"Research & Development",2501,788
+758,Male,"Research & Development",2500,789
+242,Male,"Research & Development",2500,790
+39,Male,"Research & Development",2496,791
+977,Male,"Research & Development",2479,792
+434,Female,"Research & Development",2478,793
+1878,Male,"Research & Development",2472,794
+1760,Female,"Research & Development",2468,795
+1081,Male,"Research & Development",2461,796
+430,Female,"Research & Development",2455,797
+1019,Male,"Research & Development",2451,798
+1558,Male,"Research & Development",2451,799
+227,Male,"Research & Development",2451,800
+769,Male,"Research & Development",2450,801
+1564,Male,"Research & Development",2450,802
+1675,Female,"Research & Development",2440,803
+1868,Male,"Research & Development",2439,804
+2038,Male,"Research & Development",2439,805
+1813,Male,"Research & Development",2438,806
+1767,Male,"Research & Development",2437,807
+2020,Male,"Research & Development",2436,808
+325,Male,"Research & Development",2436,809
+1939,Female,"Research & Development",2432,810
+14,Male,"Research & Development",2426,811
+1017,Female,"Research & Development",2422,812
+1604,Male,"Research & Development",2408,813
+79,Female,"Research & Development",2406,814
+2012,Male,"Research & Development",2406,815
+994,Female,"Research & Development",2404,816
+932,Male,"Research & Development",2404,817
+1783,Female,"Research & Development",2398,818
+1405,Female,"Research & Development",2394,819
+315,Male,"Research & Development",2389,820
+1361,Male,"Research & Development",2387,821
+918,Male,"Research & Development",2380,822
+1030,Male,"Research & Development",2380,823
+1850,Female,"Research & Development",2379,824
+930,Female,"Research & Development",2377,825
+1107,Male,"Research & Development",2377,826
+1185,Male,"Research & Development",2376,827
+394,Male,"Research & Development",2373,828
+1308,Male,"Research & Development",2372,829
+1292,Female,"Research & Development",2372,830
+471,Female,"Research & Development",2370,831
+164,Female,"Research & Development",2368,832
+1576,Female,"Research & Development",2367,833
+1960,Male,"Research & Development",2367,834
+848,Female,"Research & Development",2366,835
+1522,Male,"Research & Development",2362,836
+1333,Male,"Research & Development",2362,837
+895,Male,"Research & Development",2356,838
+206,Male,"Research & Development",2348,839
+1474,Male,"Research & Development",2345,840
+763,Female,"Research & Development",2342,841
+1792,Male,"Research & Development",2342,842
+54,Female,"Research & Development",2341,843
+622,Male,"Research & Development",2340,844
+346,Male,"Research & Development",2340,845
+2032,Male,"Research & Development",2339,846
+951,Female,"Research & Development",2332,847
+284,Male,"Research & Development",2328,848
+403,Male,"Research & Development",2326,849
+217,Male,"Research & Development",2323,850
+991,Male,"Research & Development",2321,851
+816,Female,"Research & Development",2319,852
+933,Female,"Research & Development",2318,853
+882,Male,"Research & Development",2314,854
+1108,Male,"Research & Development",2313,855
+247,Female,"Research & Development",2311,856
+1905,Male,"Research & Development",2307,857
+1718,Male,"Research & Development",2305,858
+1551,Male,"Research & Development",2296,859
+55,Male,"Research & Development",2293,860
+45,Male,"Research & Development",2293,861
+1206,Male,"Research & Development",2290,862
+1772,Male,"Research & Development",2289,863
+245,Female,"Research & Development",2288,864
+514,Male,"Research & Development",2285,865
+260,Female,"Research & Development",2279,866
+834,Female,"Research & Development",2274,867
+1533,Male,"Research & Development",2272,868
+996,Female,"Research & Development",2270,869
+63,Male,"Research & Development",2269,870
+945,Male,"Research & Development",2259,871
+525,Male,"Research & Development",2258,872
+1172,Male,"Research & Development",2258,873
+511,Female,"Research & Development",2244,874
+200,Male,"Research & Development",2238,875
+1244,Male,"Research & Development",2235,876
+332,Female,"Research & Development",2232,877
+1931,Male,"Research & Development",2226,878
+530,Male,"Research & Development",2218,879
+741,Female,"Research & Development",2216,880
+483,Female,"Research & Development",2213,881
+1219,Female,"Research & Development",2210,882
+1102,Male,"Research & Development",2207,883
+41,Male,"Research & Development",2206,884
+495,Male,"Research & Development",2201,885
+88,Male,"Research & Development",2194,886
+655,Female,"Research & Development",2187,887
+309,Male,"Research & Development",2177,888
+362,Male,"Research & Development",2176,889
+1202,Female,"Research & Development",2168,890
+1649,Male,"Research & Development",2166,891
+1286,Male,"Research & Development",2154,892
+286,Female,"Research & Development",2153,893
+1947,Male,"Research & Development",2144,894
+1609,Male,"Research & Development",2141,895
+1937,Female,"Research & Development",2133,896
+1546,Male,"Research & Development",2132,897
+1004,Female,"Research & Development",2132,898
+643,Male,"Research & Development",2127,899
+1448,Male,"Research & Development",2127,900
+454,Male,"Research & Development",2119,901
+391,Female,"Research & Development",2115,902
+1762,Female,"Research & Development",2109,903
+1210,Male,"Research & Development",2107,904
+1856,Female,"Research & Development",2105,905
+1434,Male,"Research & Development",2099,906
+562,Male,"Research & Development",2097,907
+1303,Female,"Research & Development",2096,908
+591,Male,"Research & Development",2093,909
+4,Male,"Research & Development",2090,910
+262,Male,"Research & Development",2089,911
+238,Male,"Research & Development",2088,912
+680,Female,"Research & Development",2083,913
+1301,Male,"Research & Development",2080,914
+116,Male,"Research & Development",2075,915
+1569,Female,"Research & Development",2074,916
+1592,Male,"Research & Development",2073,917
+377,Male,"Research & Development",2070,918
+1131,Female,"Research & Development",2070,919
+1441,Female,"Research & Development",2066,920
+1883,Male,"Research & Development",2062,921
+1581,Female,"Research & Development",2061,922
+300,Male,"Research & Development",2058,923
+700,Male,"Research & Development",2045,924
+1799,Male,"Research & Development",2044,925
+132,Male,"Research & Development",2042,926
+1053,Male,"Research & Development",2042,927
+1374,Female,"Research & Development",2029,928
+19,Male,"Research & Development",2028,929
+1698,Male,"Research & Development",2028,930
+218,Male,"Research & Development",2024,931
+881,Female,"Research & Development",2022,932
+1534,Male,"Research & Development",2018,933
+1659,Male,"Research & Development",2013,934
+1246,Female,"Research & Development",2011,935
+934,Male,"Research & Development",2008,936
+1994,Male,"Research & Development",2008,937
+1068,Female,"Research & Development",2007,938
+2051,Female,"Research & Development",2001,939
+53,Male,"Research & Development",1951,940
+1156,Male,"Research & Development",1904,941
+1248,Female,"Research & Development",1859,942
+850,Male,"Research & Development",1706,943
+556,Male,"Research & Development",1702,944
+1368,Female,"Research & Development",1611,945
+811,Male,"Research & Development",1601,946
+1506,Male,"Research & Development",1563,947
+1839,Female,"Research & Development",1514,948
+201,Female,"Research & Development",1483,949
+405,Male,"Research & Development",1420,950
+1079,Female,"Research & Development",1416,951
+1692,Male,"Research & Development",1393,952
+704,Male,"Research & Development",1281,953
+1482,Male,"Research & Development",1274,954
+1433,Female,"Research & Development",1261,955
+30,Male,"Research & Development",1232,956
+1270,Male,"Research & Development",1223,957
+1974,Female,"Research & Development",1129,958
+243,Male,"Research & Development",1102,959
+1012,Male,"Research & Development",1051,960
+701,Male,"Research & Development",1009,961
+1282,Male,Sales,19847,1
+1038,Female,Sales,19845,2
+1740,Male,Sales,19833,3
+1578,Male,Sales,19586,4
+323,Female,Sales,19517,5
+1591,Male,Sales,19331,6
+329,Male,Sales,19068,7
+38,Female,Sales,18947,8
+1277,Female,Sales,18824,9
+1280,Female,Sales,18789,10
+1029,Male,Sales,18303,11
+1267,Male,Sales,18213,12
+558,Female,Sales,18041,13
+1938,Female,Sales,17875,14
+1045,Female,Sales,17650,15
+1602,Male,Sales,17567,16
+1124,Male,Sales,17465,17
+992,Male,Sales,17444,18
+1204,Female,Sales,17048,19
+158,Male,Sales,16959,20
+363,Female,Sales,16872,21
+776,Male,Sales,16856,22
+597,Female,Sales,16835,23
+1527,Female,Sales,16606,24
+625,Female,Sales,16595,25
+851,Female,Sales,16307,26
+1824,Male,Sales,16291,27
+327,Female,Sales,16064,28
+410,Male,Sales,16015,29
+1676,Female,Sales,15972,30
+23,Female,Sales,15427,31
+981,Male,Sales,14852,32
+568,Male,Sales,14118,33
+131,Male,Sales,13872,34
+746,Female,Sales,13770,35
+1167,Male,Sales,13758,36
+1372,Male,Sales,13695,37
+298,Female,Sales,13591,38
+404,Female,Sales,13525,39
+1975,Male,Sales,13341,40
+1039,Female,Sales,13320,41
+1863,Female,Sales,13225,42
+532,Female,Sales,13212,43
+986,Female,Sales,13194,44
+1138,Male,Sales,13120,45
+1716,Male,Sales,12936,46
+473,Female,Sales,12504,47
+2056,Female,Sales,12031,48
+1048,Male,Sales,11904,49
+897,Male,Sales,11836,50
+613,Male,Sales,11557,51
+862,Female,Sales,10934,52
+615,Male,Sales,10932,53
+215,Male,Sales,10855,54
+2055,Male,Sales,10854,55
+1076,Male,Sales,10798,56
+1453,Male,Sales,10793,57
+864,Male,Sales,10761,58
+1070,Female,Sales,10686,59
+307,Male,Sales,10609,60
+970,Male,Sales,10609,61
+1391,Male,Sales,10596,62
+729,Male,Sales,10475,63
+244,Female,Sales,10453,64
+1968,Male,Sales,10448,65
+1815,Female,Sales,10447,66
+2016,Female,Sales,10422,67
+291,Male,Sales,10400,68
+1243,Female,Sales,10377,69
+1732,Male,Sales,10368,70
+967,Male,Sales,10325,71
+1639,Male,Sales,10306,72
+573,Female,Sales,10266,73
+106,Male,Sales,10239,74
+1293,Female,Sales,10231,75
+1457,Male,Sales,10096,76
+1395,Male,Sales,9998,77
+293,Female,Sales,9981,78
+592,Male,Sales,9980,79
+1582,Male,Sales,9924,80
+1862,Male,Sales,9907,81
+1950,Male,Sales,9888,82
+1933,Female,Sales,9854,83
+1324,Female,Sales,9852,84
+154,Female,Sales,9738,85
+1047,Male,Sales,9725,86
+1562,Male,Sales,9714,87
+1882,Male,Sales,9713,88
+954,Male,Sales,9705,89
+481,Male,Sales,9699,90
+1833,Female,Sales,9637,91
+118,Male,Sales,9619,92
+1739,Male,Sales,9610,93
+656,Male,Sales,9602,94
+1100,Male,Sales,9582,95
+1700,Male,Sales,9525,96
+228,Female,Sales,9419,97
+488,Male,Sales,9355,98
+1425,Female,Sales,9278,99
+1568,Male,Sales,9250,100
+1708,Male,Sales,9241,101
+174,Female,Sales,9208,102
+1446,Male,Sales,9204,103
+1318,Male,Sales,9094,104
+580,Female,Sales,9071,105
+74,Male,Sales,9069,106
+207,Female,Sales,8998,107
+1218,Male,Sales,8966,108
+2037,Male,Sales,8938,109
+302,Female,Sales,8865,110
+626,Male,Sales,8834,111
+314,Female,Sales,8789,112
+1119,Male,Sales,8740,113
+56,Male,Sales,8726,114
+230,Female,Sales,8686,115
+183,Male,Sales,8639,116
+1951,Male,Sales,8628,117
+1497,Male,Sales,8620,118
+1758,Female,Sales,8564,119
+1469,Male,Sales,8463,120
+1319,Male,Sales,8446,121
+567,Female,Sales,8412,122
+1066,Male,Sales,8396,123
+534,Male,Sales,8392,124
+682,Female,Sales,8381,125
+1268,Male,Sales,8380,126
+1749,Male,Sales,8346,127
+463,Female,Sales,8268,128
+1588,Male,Sales,8237,129
+1157,Female,Sales,8224,130
+176,Male,Sales,8189,131
+1761,Male,Sales,8161,132
+712,Male,Sales,8120,133
+1915,Female,Sales,8103,134
+406,Male,Sales,8020,135
+1801,Male,Sales,7991,136
+312,Female,Sales,7918,137
+985,Male,Sales,7880,138
+1706,Male,Sales,7847,139
+984,Male,Sales,7823,140
+840,Female,Sales,7654,141
+2024,Female,Sales,7644,142
+904,Male,Sales,7642,143
+283,Female,Sales,7639,144
+81,Female,Sales,7637,145
+513,Male,Sales,7596,146
+789,Male,Sales,7587,147
+438,Male,Sales,7547,148
+1050,Female,Sales,7525,149
+453,Male,Sales,7457,150
+152,Male,Sales,7428,151
+1125,Male,Sales,7351,152
+1165,Female,Sales,7336,153
+1869,Female,Sales,7314,154
+204,Male,Sales,7295,155
+982,Male,Sales,7264,156
+1754,Male,Sales,7140,157
+677,Male,Sales,7104,158
+1535,Male,Sales,7083,159
+1678,Male,Sales,7082,160
+947,Female,Sales,6932,161
+349,Male,Sales,6931,162
+416,Male,Sales,6929,163
+1355,Female,Sales,6893,164
+1036,Male,Sales,6861,165
+1239,Female,Sales,6852,166
+1927,Male,Sales,6834,167
+35,Male,Sales,6825,168
+1585,Female,Sales,6815,169
+754,Male,Sales,6804,170
+1823,Male,Sales,6799,171
+723,Male,Sales,6796,172
+1734,Male,Sales,6735,173
+2044,Male,Sales,6728,174
+2035,Female,Sales,6712,175
+299,Female,Sales,6696,176
+1105,Female,Sales,6694,177
+479,Female,Sales,6653,178
+2045,Female,Sales,6652,179
+366,Male,Sales,6644,180
+783,Male,Sales,6632,181
+1912,Female,Sales,6583,182
+604,Male,Sales,6582,183
+1179,Male,Sales,6578,184
+533,Female,Sales,6577,185
+523,Female,Sales,6538,186
+889,Male,Sales,6524,187
+378,Male,Sales,6502,188
+1898,Female,Sales,6500,189
+808,Female,Sales,6500,190
+1557,Female,Sales,6439,191
+785,Female,Sales,6397,192
+1560,Male,Sales,6392,193
+492,Male,Sales,6380,194
+449,Male,Sales,6349,195
+1040,Female,Sales,6347,196
+868,Male,Sales,6334,197
+786,Male,Sales,6274,198
+641,Male,Sales,6272,199
+936,Female,Sales,6244,200
+1399,Male,Sales,6232,201
+599,Male,Sales,6230,202
+458,Female,Sales,6214,203
+1304,Male,Sales,6209,204
+857,Male,Sales,6201,205
+781,Female,Sales,6180,206
+163,Male,Sales,6172,207
+1329,Male,Sales,6151,208
+160,Male,Sales,6146,209
+1733,Male,Sales,6134,210
+1356,Female,Sales,6125,211
+1390,Male,Sales,6120,212
+456,Female,Sales,6118,213
+1779,Female,Sales,6029,214
+1,Female,Sales,5993,215
+303,Female,Sales,5940,216
+182,Female,Sales,5902,217
+1650,Male,Sales,5869,218
+401,Male,Sales,5828,219
+1797,Male,Sales,5813,220
+62,Male,Sales,5772,221
+1403,Female,Sales,5769,222
+1487,Female,Sales,5765,223
+142,Male,Sales,5744,224
+1929,Female,Sales,5736,225
+516,Female,Sales,5715,226
+1163,Female,Sales,5714,227
+1986,Female,Sales,5677,228
+1849,Male,Sales,5675,229
+1880,Female,Sales,5673,230
+983,Female,Sales,5666,231
+1436,Female,Sales,5647,232
+1967,Male,Sales,5617,233
+382,Female,Sales,5605,234
+1117,Female,Sales,5593,235
+690,Female,Sales,5561,236
+1945,Male,Sales,5561,237
+1908,Male,Sales,5507,238
+1670,Male,Sales,5505,239
+1924,Male,Sales,5487,240
+1466,Male,Sales,5486,241
+420,Male,Sales,5484,242
+1673,Female,Sales,5476,243
+91,Female,Sales,5473,244
+1548,Male,Sales,5473,245
+1784,Female,Sales,5468,246
+653,Male,Sales,5460,247
+68,Female,Sales,5454,248
+120,Male,Sales,5441,249
+1645,Male,Sales,5440,250
+2036,Male,Sales,5406,251
+1835,Female,Sales,5405,252
+732,Male,Sales,5405,253
+722,Male,Sales,5396,254
+2065,Male,Sales,5390,255
+1935,Female,Sales,5380,256
+52,Female,Sales,5376,257
+1681,Female,Sales,5368,258
+1188,Female,Sales,5346,259
+2041,Female,Sales,5343,260
+621,Male,Sales,5337,261
+1613,Male,Sales,5332,262
+796,Male,Sales,5326,263
+819,Female,Sales,5324,264
+502,Male,Sales,5304,265
+747,Male,Sales,5304,266
+1479,Male,Sales,5301,267
+476,Male,Sales,5296,268
+498,Male,Sales,5253,269
+361,Male,Sales,5249,270
+445,Female,Sales,5238,271
+436,Female,Sales,5228,272
+1233,Male,Sales,5220,273
+121,Female,Sales,5209,274
+1962,Female,Sales,5204,275
+1254,Female,Sales,5171,276
+842,Male,Sales,5160,277
+1171,Male,Sales,5155,278
+1845,Female,Sales,5154,279
+1756,Female,Sales,5147,280
+1943,Male,Sales,5087,281
+990,Male,Sales,5079,282
+1371,Male,Sales,5071,283
+125,Male,Sales,5010,284
+240,Female,Sales,5006,285
+128,Female,Sales,4999,286
+1731,Male,Sales,4978,287
+1037,Male,Sales,4969,288
+1137,Male,Sales,4968,289
+728,Male,Sales,4960,290
+1240,Male,Sales,4950,291
+500,Female,Sales,4936,292
+916,Male,Sales,4908,293
+387,Male,Sales,4907,294
+2018,Female,Sales,4907,295
+1507,Male,Sales,4898,296
+620,Female,Sales,4859,297
+707,Male,Sales,4851,298
+2046,Female,Sales,4850,299
+606,Male,Sales,4805,300
+846,Female,Sales,4779,301
+1428,Female,Sales,4779,302
+1481,Female,Sales,4768,303
+1478,Male,Sales,4759,304
+475,Female,Sales,4736,305
+1113,Male,Sales,4728,306
+1387,Male,Sales,4724,307
+600,Male,Sales,4717,308
+631,Male,Sales,4707,309
+1836,Male,Sales,4684,310
+446,Male,Sales,4682,311
+195,Male,Sales,4668,312
+469,Male,Sales,4649,313
+1853,Male,Sales,4648,314
+714,Female,Sales,4647,315
+1598,Female,Sales,4639,316
+1362,Female,Sales,4639,317
+1380,Female,Sales,4614,318
+975,Female,Sales,4601,319
+1489,Female,Sales,4599,320
+1503,Female,Sales,4591,321
+1667,Male,Sales,4581,322
+720,Female,Sales,4577,323
+60,Male,Sales,4568,324
+175,Female,Sales,4559,325
+388,Male,Sales,4554,326
+1220,Female,Sales,4539,327
+1281,Female,Sales,4538,328
+903,Female,Sales,4537,329
+1757,Female,Sales,4507,330
+1710,Female,Sales,4502,331
+527,Female,Sales,4487,332
+437,Male,Sales,4478,333
+333,Male,Sales,4465,334
+1995,Male,Sales,4440,335
+859,Male,Sales,4403,336
+1439,Male,Sales,4400,337
+1909,Female,Sales,4393,338
+1612,Male,Sales,4385,339
+1477,Male,Sales,4373,340
+800,Male,Sales,4342,341
+1212,Male,Sales,4327,342
+100,Male,Sales,4312,343
+618,Male,Sales,4306,344
+1114,Female,Sales,4302,345
+956,Male,Sales,4294,346
+684,Female,Sales,4286,347
+507,Female,Sales,4260,348
+885,Male,Sales,4256,349
+650,Male,Sales,4233,350
+129,Male,Sales,4221,351
+1583,Female,Sales,4198,352
+879,Male,Sales,4194,353
+1787,Male,Sales,4189,354
+1669,Male,Sales,4187,355
+1003,Female,Sales,4163,356
+1445,Female,Sales,4162,357
+72,Female,Sales,4157,358
+1812,Male,Sales,4127,359
+1211,Male,Sales,4115,360
+1965,Male,Sales,4105,361
+1349,Female,Sales,4103,362
+1396,Male,Sales,4078,363
+595,Female,Sales,4051,364
+855,Male,Sales,4037,365
+709,Female,Sales,4028,366
+1774,Male,Sales,4001,367
+330,Female,Sales,3931,368
+738,Male,Sales,3875,369
+1864,Female,Sales,3540,370
+2019,Male,Sales,3482,371
+669,Male,Sales,3447,372
+27,Male,Sales,3407,373
+925,Female,Sales,3294,374
+554,Female,Sales,3202,375
+248,Female,Sales,3140,376
+1996,Male,Sales,3067,377
+667,Male,Sales,3041,378
+585,Male,Sales,2983,379
+467,Male,Sales,2976,380
+900,Female,Sales,2973,381
+2060,Female,Sales,2966,382
+1486,Male,Sales,2909,383
+893,Male,Sales,2899,384
+1961,Male,Sales,2858,385
+1875,Female,Sales,2856,386
+485,Female,Sales,2851,387
+1190,Female,Sales,2827,388
+896,Female,Sales,2800,389
+311,Male,Sales,2793,390
+1135,Male,Sales,2791,391
+399,Female,Sales,2789,392
+1379,Female,Sales,2785,393
+1657,Female,Sales,2783,394
+1752,Female,Sales,2760,395
+1680,Male,Sales,2728,396
+494,Female,Sales,2716,397
+47,Male,Sales,2683,398
+1780,Male,Sales,2679,399
+1226,Male,Sales,2678,400
+1691,Female,Sales,2655,401
+1556,Male,Sales,2644,402
+749,Male,Sales,2642,403
+484,Male,Sales,2610,404
+666,Female,Sales,2579,405
+805,Female,Sales,2572,406
+1364,Female,Sales,2534,407
+508,Male,Sales,2476,408
+1554,Female,Sales,2430,409
+952,Male,Sales,2413,410
+1492,Male,Sales,2404,411
+632,Male,Sales,2400,412
+2021,Male,Sales,2380,413
+555,Female,Sales,2351,414
+1044,Female,Sales,2342,415
+941,Male,Sales,2329,416
+235,Female,Sales,2325,417
+1077,Female,Sales,2323,418
+113,Male,Sales,2322,419
+1541,Male,Sales,2308,420
+205,Male,Sales,2306,421
+1331,Female,Sales,2302,422
+766,Male,Sales,2297,423
+1702,Male,Sales,2275,424
+2013,Male,Sales,2269,425
+216,Female,Sales,2231,426
+1055,Female,Sales,2220,427
+478,Female,Sales,2174,428
+974,Female,Sales,2157,429
+959,Male,Sales,2121,430
+645,Male,Sales,2096,431
+42,Male,Sales,2086,432
+922,Female,Sales,2044,433
+648,Male,Sales,2033,434
+1495,Female,Sales,2033,435
+49,Female,Sales,2014,436
+614,Male,Sales,1878,437
+2023,Male,Sales,1790,438
+167,Male,Sales,1675,439
+1624,Female,Sales,1569,440
+1427,Female,Sales,1359,441
+411,Female,Sales,1200,442
+1273,Male,Sales,1118,443
+1928,Male,Sales,1091,444
+1876,Male,Sales,1081,445
+1056,Male,Sales,1052,446
